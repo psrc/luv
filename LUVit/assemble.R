@@ -1,20 +1,24 @@
 # Script for assembling LUV-it spreadsheet from simulation results
 # Hana Sevcikova, PSRC
-# Last update: June 14, 2023
+# Last update: December 8, 2026
 
 library(data.table)
 library(openxlsx2)
 
 # set working directory to the location of this source file (e.g. in Rstudio or using setwd())
-setwd("I:/LandUseForecast/luvrepo/LUVit")
-#setwd("~/psrc/ForecastProducts/luv/LUVit")
+#setwd("I:/LandUseForecast/luvrepo/LUVit")
+setwd("~/psrc/ForecastProducts/luv/LUVit")
 #setwd("C:/code_repos/luv/LUVit")
 
+Xwalk.data.dir <- "data/2026"
+
 # which run to use
-run <- "run_120.run_2023_05_11_12_57" 
+#run <- "run_120.run_2023_05_11_12_57" 
+run <- "run_85.2026_11_25_10_02"
 
 # where are the indicators
-run.dir <- "N:/vision2050/opusgit/urbansim_data/data/psrc_parcel/runs/awsmodel04"
+#run.dir <- "N:/vision2050/opusgit/urbansim_data/data/psrc_parcel/runs/awsmodel06"
+run.dir <- "~/N/vision2050/opusgit/urbansim_data/data/psrc_parcel/runs/awsmodel06"
 #run.dir <- "~/n$/vision2050/opusgit/urbansim_data/data/psrc_parcel/runs/awsmodel04"
 
 # whole path to the group-quarters Excel file
@@ -30,12 +34,12 @@ indicators.dir <- file.path(run.dir, run, "indicators")
 # load BG crosswalks
 # (contains columns county_id, census_2010_block_id, census_block_id, census_tract_id, 
 # faz_id, zone_id, city_id, control_id, control_hct_id, target_id, census_2010_tract_id)
-bgXwalk10 <- fread("data/2010_census_block_crosswalk.csv")
-bgXwalk10[, census_2010_block_id := as.character(census_2010_block_id)]
-bgXwalk10[, census_2010_tract_id := as.character(census_2010_tract_id)]
-bgXwalk10[, subreg_id := control_hct_id]
+#bgXwalk10 <- fread("data/2010_census_block_crosswalk.csv")
+#bgXwalk10[, census_2010_block_id := as.character(census_2010_block_id)]
+#bgXwalk10[, census_2010_tract_id := as.character(census_2010_tract_id)]
+#bgXwalk10[, subreg_id := control_hct_id]
 
-bgXwalk20 <- fread("data/2020_census_block_crosswalk.csv")
+bgXwalk20 <- fread(file.path(Xwalk.data.dir, "2020_census_block_crosswalk.csv"))
 #bgXwalk20[, census_2020_block_id := as.character(census_2020_block_id)]
 #bgXwalk20[, census_2020_tract_id := as.character(census_2020_tract_id)]
 bgXwalk20[, census_2020_block_geoid := as.character(census_2020_block_geoid)]
@@ -46,28 +50,30 @@ county.names <- data.table(county_id = c(33, 35, 53, 61),
                             County = c("King", "Kitsap", "Pierce", "Snohomish"))
 
 # load GQ info and merge with various geo cross walks
-#gq <- data.table(read_xlsx(gq.file, startRow = 5, cols = c(22, 25, 27, 30:33, 28))) # read the actual numbers
-gq10 <- data.table(read_xlsx(gq.file, startRow = 3, cols = 1:9, sheet = "updated_block10_gqpop")) # read the actual numbers
-gq10[, census_2010_block_id := as.character(Blocks2010)][, Blocks2010 := NULL]
-gqcols10 <- colnames(gq10)[-ncol(gq10)]
-gq10 <- merge(bgXwalk10, gq10, by = "census_2010_block_id")
+##gq <- data.table(read_xlsx(gq.file, startRow = 5, cols = c(22, 25, 27, 30:33, 28))) # read the actual numbers
+#gq10 <- data.table(read_xlsx(gq.file, startRow = 3, cols = 1:9, sheet = "updated_block10_gqpop")) # read the actual numbers
+#gq10[, census_2010_block_id := as.character(Blocks2010)][, Blocks2010 := NULL]
+#gqcols10 <- colnames(gq10)[-ncol(gq10)]
+#gq10 <- merge(bgXwalk10, gq10, by = "census_2010_block_id")
 
 gq20 <- data.table(read_xlsx(gq.file, startRow = 3, cols = 1:9, sheet = "updated_block20_gqpop")) # read the actual numbers
 gq20[, census_2020_block_geoid := as.character(Blocks2020)][, Blocks2020 := NULL]
 gqcols20 <- colnames(gq20)[-ncol(gq20)]
 gq20 <- merge(bgXwalk20, gq20, by = "census_2020_block_geoid")
 
-tazXwalk <- fread("data/zones.txt")
-tractXwalk10 <- fread("data/census_tracts.csv")
-tractXwalk20 <- fread("data/census_2020_tracts.csv")
+tazXwalk <- fread(file.path(Xwalk.data.dir, "zones.txt"))
+#tractXwalk10 <- fread(file.path(Xwalk.data.dir, "census_tracts.csv"))
+tractXwalk20 <- fread(file.path(Xwalk.data.dir, "census_2020_tracts.csv"))
 
 # load military
 mil <- data.table(read_xlsx(gq.file, sheet = "enlisted w 2020 census block"))
 setnames(mil, c("2017", "2045"), c("2018", "2044")) # use 2017 as 2018 and 2045 as 2044
 miltimecols <- colnames(mil)[(ncol(mil)-7) : ncol(mil)]
-mil <- mil[, c("census_block_id 2010", "geoid20", miltimecols), with = FALSE]
-setnames(mil, c("census_block_id 2010", "geoid20"), c("census_block_id", "census_2020_block_geoid"))
-mil10 <- merge(bgXwalk10, mil, by = "census_block_id")
+#mil <- mil[, c("census_block_id 2010", "geoid20", miltimecols), with = FALSE]
+mil <- mil[, c("geoid20", miltimecols), with = FALSE]
+#setnames(mil, c("census_block_id 2010", "geoid20"), c("census_block_id", "census_2020_block_geoid"))
+setnames(mil, c("geoid20"), c("census_2020_block_geoid"))
+#mil10 <- merge(bgXwalk10, mil, by = "census_block_id")
 mil20 <- merge(bgXwalk20, mil, by = "census_2020_block_geoid")
 
 # derive number of time points and the actual years
@@ -76,7 +82,7 @@ years <- as.integer(substr(colnames(hh)[-1], 12, 15))
 ntime <- length(years)
 
 # load controls & cities names
-control.names <- fread("data/control_hct_crosswalk.csv")
+control.names <- fread(file.path(Xwalk.data.dir, "control_hct_crosswalk.csv"))
 
 #wb <- createWorkbook()
 #headSty <- createStyle(fgFill = "#DCE6F1", halign = "center", border = "TopBottomLeftRight")
@@ -101,13 +107,13 @@ assemble.residential.table <- function(file.hh, file.hhpop, id.name){
     # Incorporate GQ (convert hhpop and gq into long format and join)
     hhpopl <- melt(hhpop, id.vars = id.name)
     hhpopl[, year := as.integer(substr(variable, 7, 10))]
-    if(id.name == "census_2020_tract_id"){
+#    if(id.name == "census_2020_tract_id"){
         gq <-  gq20
         gqcols <- gqcols20
-    } else {
-        gq <-  gq10
-        gqcols <- gqcols10
-    }
+#    } else {
+#        gq <-  gq10
+#        gqcols <- gqcols10
+#    }
     GQl <- melt(gq[, c(id.name, gqcols), with = FALSE], id.vars = id.name, variable.factor = FALSE)
     #GQl[, year := as.integer(substr(variable, 3,6))]
     GQl[, year := as.integer(variable)]
@@ -131,7 +137,8 @@ assemble.employment.table <- function(file.jobs, file.jobs.by.sector, id.name){
     # account for enlisted personnel (convert to long format and join with total jobs)
     jobsl <- melt(jobs, id.vars = id.name)
     jobsl[, year := as.integer(substr(variable, 8, 11))]
-    mil <- if(id.name == "census_2020_tract_id") mil20 else mil10
+    #mil <- if(id.name == "census_2020_tract_id") mil20 else mil10
+    mil <- mil20
     mill <- melt(mil[, c(id.name, miltimecols), with = FALSE], id.vars = id.name, variable.factor = FALSE)
     mill[, year := as.integer(variable)]
     mils <- mill[, .(mil = round(sum(value), 0)), by = c(id.name, "year")] # aggregate to the desired geography
@@ -207,7 +214,7 @@ wb <- wb_add_worksheet(wb, "County")$
     add_data_table(x = geores, withFilter = FALSE, bandedRows = FALSE)$
     set_col_widths(cols = 2:ncol(geores), widths = 15)$  # width of numeric columns
     set_col_widths(cols = 1, widths = 10)$  # width of County column
-    add_font(dims = paste0("A6:", int2col(ncol(geores)), 6), bold = "single") # Region in boldface
+    add_font(dims = paste0("A6:", int2col(ncol(geores)), 6), bold = TRUE) # Region in boldface
 wb <- add.header.style(wb, ntime = ntime)
 
 
@@ -371,34 +378,34 @@ wb <- add.header.style(wb, ntime = ntime, nwhite = nfreeze)
 #wb <- wb_add_filter(wb, rows = 1, cols = 1:2)
 
 
-# assemble 2010 Tract results
-#########################
-cat("\nAssembling 2010 Tract results ...")
-
-geores <- assemble.hh.jobs("census_tract", "census_tract_id")
-
-# add county info
-geores <- merge(tractXwalk10[, .(county_id, census_tract_id, geoid10)], geores, by = "census_tract_id")
-geores <- merge(county.names, geores, by = "county_id")[, `:=`(county_id = NULL, census_tract_id = NULL)]
-#setcolorder(res, c("County", "zone_id"))
-setnames(geores, "geoid10", "Tract")
-
-nfreeze <- 2
-wb <- wb_add_worksheet(wb, "Tract")$
-    freeze_pane(firstActiveCol = nfreeze + 1, firstActiveRow = 2)$
-    add_data_table(x = geores, withFilter = FALSE, bandedRows = FALSE)$
-    set_col_widths(cols = (nfreeze + 1):(ncol(geores)+nfreeze), widths = 15)$ # width of numeric columns
-    set_col_widths(cols = 1, widths = 10)$  # width of County column
-    set_col_widths(cols = 2:nfreeze, widths = 15)  # width of id columns
-
-wb <- add.header.style(wb, ntime = ntime, nwhite = nfreeze)
-#wb <- wb_add_filter(wb, rows = 1, cols = 1:2)
+# # assemble 2010 Tract results
+# #########################
+# cat("\nAssembling 2010 Tract results ...")
+# 
+# geores <- assemble.hh.jobs("census_tract", "census_tract_id")
+# 
+# # add county info
+# geores <- merge(tractXwalk10[, .(county_id, census_tract_id, geoid10)], geores, by = "census_tract_id")
+# geores <- merge(county.names, geores, by = "county_id")[, `:=`(county_id = NULL, census_tract_id = NULL)]
+# #setcolorder(res, c("County", "zone_id"))
+# setnames(geores, "geoid10", "Tract")
+# 
+# nfreeze <- 2
+# wb <- wb_add_worksheet(wb, "Tract")$
+#     freeze_pane(firstActiveCol = nfreeze + 1, firstActiveRow = 2)$
+#     add_data_table(x = geores, withFilter = FALSE, bandedRows = FALSE)$
+#     set_col_widths(cols = (nfreeze + 1):(ncol(geores)+nfreeze), widths = 15)$ # width of numeric columns
+#     set_col_widths(cols = 1, widths = 10)$  # width of County column
+#     set_col_widths(cols = 2:nfreeze, widths = 15)  # width of id columns
+# 
+# wb <- add.header.style(wb, ntime = ntime, nwhite = nfreeze)
+# #wb <- wb_add_filter(wb, rows = 1, cols = 1:2)
 
 # assemble 2020 Tract results
 #########################
 cat("\nAssembling 2020 Tract results ...")
 
-geores <- assemble.hh.jobs("census_2020_tract", "census_2020_tract_id")
+geores <- assemble.hh.jobs("census_tract", "census_tract_id")
 
 # add county info
 geores <- merge(tractXwalk20[, .(county_id, census_2020_tract_id, census_2020_tract_geoid)], 
