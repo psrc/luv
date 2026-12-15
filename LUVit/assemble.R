@@ -7,14 +7,15 @@ library(openxlsx2)
 
 # set working directory to the location of this source file (e.g. in Rstudio or using setwd())
 #setwd("I:/LandUseForecast/luvrepo/LUVit")
-setwd("~/psrc/ForecastProducts/luv/LUVit")
+#setwd("~/psrc/ForecastProducts/luv/LUVit")
 #setwd("C:/code_repos/luv/LUVit")
+setwd("~/J/LandUseForecast/luvrepo/LUVit")
 
 Xwalk.data.dir <- "data/2026"
 
 # which run to use
 #run <- "run_120.run_2023_05_11_12_57" 
-run <- "run_85.2026_11_25_10_02"
+run <- "run_87.2026_12_10_15_59"
 
 # where are the indicators
 #run.dir <- "N:/vision2050/opusgit/urbansim_data/data/psrc_parcel/runs/awsmodel06"
@@ -27,7 +28,7 @@ gq.file <- "Upd_OFM_SAEP_GQPop_Block_TAZ_Corres.xlsx"
 
 # Name of the excel file that contains meta info
 # The LUV-it results will be attached to whatever sheets are already in this file
-metafile <- "LUVit_metadata.xlsx"
+metafile <- "LUVit_2026_metadata.xlsx"
 
 indicators.dir <- file.path(run.dir, run, "indicators")
 
@@ -44,6 +45,7 @@ bgXwalk20 <- fread(file.path(Xwalk.data.dir, "2020_census_block_crosswalk.csv"))
 #bgXwalk20[, census_2020_tract_id := as.character(census_2020_tract_id)]
 bgXwalk20[, census_2020_block_geoid := as.character(census_2020_block_geoid)]
 bgXwalk20[, census_2020_tract_geoid := as.character(census_2020_tract_geoid)]
+setnames(bgXwalk20, "census_2020_tract_id", "census_tract_id")
 bgXwalk20[, subreg_id := control_hct_id]
 
 county.names <- data.table(county_id = c(33, 35, 53, 61), 
@@ -64,6 +66,7 @@ gq20 <- merge(bgXwalk20, gq20, by = "census_2020_block_geoid")
 tazXwalk <- fread(file.path(Xwalk.data.dir, "zones.txt"))
 #tractXwalk10 <- fread(file.path(Xwalk.data.dir, "census_tracts.csv"))
 tractXwalk20 <- fread(file.path(Xwalk.data.dir, "census_2020_tracts.csv"))
+setnames(tractXwalk20, "census_2020_tract_id", "census_tract_id")
 
 # load military
 mil <- data.table(read_xlsx(gq.file, sheet = "enlisted w 2020 census block"))
@@ -403,18 +406,18 @@ wb <- add.header.style(wb, ntime = ntime, nwhite = nfreeze)
 
 # assemble 2020 Tract results
 #########################
-cat("\nAssembling 2020 Tract results ...")
+cat("\nAssembling Census Tract results ...")
 
 geores <- assemble.hh.jobs("census_tract", "census_tract_id")
 
 # add county info
-geores <- merge(tractXwalk20[, .(county_id, census_2020_tract_id, census_2020_tract_geoid)], 
-                geores, by = "census_2020_tract_id")
-geores <- merge(county.names, geores, by = "county_id")[, `:=`(county_id = NULL, census_2020_tract_id = NULL)]
-setnames(geores, "census_2020_tract_geoid", "Tract2020")
+geores <- merge(tractXwalk20[, .(county_id, census_tract_id, census_2020_tract_geoid)], 
+                geores, by = "census_tract_id")
+geores <- merge(county.names, geores, by = "county_id")[, `:=`(county_id = NULL, census_tract_id = NULL)]
+setnames(geores, "census_2020_tract_geoid", "CensusTract")
 
 nfreeze <- 2
-wb <- wb_add_worksheet(wb, "Tract2020")$
+wb <- wb_add_worksheet(wb, "CensusTract")$
     freeze_pane(firstActiveCol = nfreeze + 1, firstActiveRow = 2)$
     add_data_table(x = geores, withFilter = FALSE, bandedRows = FALSE)$
     set_col_widths(cols = (nfreeze + 1):(ncol(geores)+nfreeze), widths = 15)$ # width of numeric columns
