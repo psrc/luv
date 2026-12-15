@@ -657,27 +657,27 @@ DatasetTable (
       ##============================
 
       Table(
-            attribute = 'households=census_tract.aggregate(urbansim_parcel.parcel.number_of_households)',
+            attribute = 'households=census_tract.aggregate(urbansim_parcel.parcel.number_of_households, intermediates=[census_block, census_block_group])',
             dataset_name = 'census_tract',
             source_data = source_data,
             ),
         Table(
-            attribute = 'population=census_tract.aggregate(urbansim_parcel.parcel.population)',
+            attribute = 'population=census_tract.aggregate(urbansim_parcel.parcel.number_of_households, intermediates=[census_block, census_block_group])',
             dataset_name = 'census_tract',
             source_data = source_data,
             ),
         Table(
-            attribute = 'employment=census_tract.aggregate(urbansim_parcel.parcel.number_of_jobs)',
+            attribute = 'employment=census_tract.aggregate(urbansim_parcel.parcel.number_of_households, intermediates=[census_block, census_block_group])',
             dataset_name = 'census_tract',
             source_data = source_data,
             ),
-        # Table(
-        # attribute = 'nonres_sqft=fcensus_tract.aggregate(urbansim_parcel.parcel.non_residential_sqft, intermediates=[census_block_group])',
-            # dataset_name = 'census_tract',
-            # source_data = source_data,
-            # )
+        Table(
+			attribute = 'nonres_sqft=census_tract.aggregate(urbansim_parcel.parcel.number_of_households, intermediates=[census_block, census_block_group])',
+            dataset_name = 'census_tract',
+            source_data = source_data,
+            ),
             Table(
-            attribute = 'residential_units=census_tract.aggregate(urbansim_parcel.parcel.residential_units)',
+            attribute = 'residential_units=census_tract.aggregate(urbansim_parcel.parcel.number_of_households, intermediates=[census_block, census_block_group])',
             dataset_name = 'census_tract',
             source_data = source_data,
             ),
