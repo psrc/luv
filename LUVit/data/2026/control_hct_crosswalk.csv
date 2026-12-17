@@ -1,206 +1,206 @@
-city_id,city_name,cnt,control_hct_id,control_hct_name,control_id,control_name,county_id,rg_proposed,target_id,target_name
-3.0,Bellevue,29141.0,1.0,Bellevue,1.0,Bellevue,33.0,Metro,1.0,Bellevue
-38.0,Seattle,107602.0,2.0,Seattle,2.0,Seattle,33.0,Metro,2.0,Seattle
-1.0,Auburn,16836.0,3.0,Auburn,3.0,Auburn,33.0,Core,3.0,Auburn
-6.0,Bothell,6325.0,4.0,Bothell,4.0,Bothell,33.0,Core,4.0,Bothell
-7.0,Burien,11978.0,5.0,Burien,5.0,Burien,33.0,Core,5.0,Burien
-16.0,Federal Way,20645.0,6.0,Federal Way,6.0,Federal Way,33.0,Core,6.0,Federal Way
-18.0,Issaquah,8464.0,7.0,Issaquah,7.0,Issaquah,33.0,Core,7.0,Issaquah
-21.0,Kent,24081.0,8.0,Kent,8.0,Kent,33.0,Core,8.0,Kent
-23.0,Kirkland,20942.0,9.0,Kirkland,9.0,Kirkland,33.0,Core,9.0,Kirkland
-34.0,Redmond,13383.0,10.0,Redmond,10.0,Redmond,33.0,Core,10.0,Redmond
-35.0,Renton,22824.0,11.0,Renton,11.0,Renton,33.0,Core,11.0,Renton
-37.0,SeaTac,4941.0,12.0,SeaTac,12.0,SeaTac,33.0,Core,12.0,SeaTac
-43.0,Tukwila,2687.0,13.0,Tukwila,13.0,Tukwila,33.0,Core,13.0,Tukwila
-12.0,Des Moines,7530.0,14.0,Des Moines,14.0,Des Moines,33.0,HCT,14.0,Des Moines
-44.0,Uninc Urban King,8692.0,15.0,Federal Way PAA,15.0,Federal Way PAA,33.0,HCT,15.0,Federal Way PAA
-19.0,Kenmore,7065.0,16.0,Kenmore,16.0,Kenmore,33.0,HCT,16.0,Kenmore
-24.0,Lake Forest Park,4119.0,17.0,Lake Forest Park,17.0,Lake Forest Park,33.0,HCT,17.0,Lake Forest Park
-27.0,Mercer Island,7379.0,18.0,Mercer Island,18.0,Mercer Island,33.0,HCT,18.0,Mercer Island
-29.0,Newcastle,3925.0,19.0,Newcastle,19.0,Newcastle,33.0,HCT,19.0,Newcastle
-44.0,Uninc Urban King,4101.0,20.0,North Highline,20.0,North Highline,33.0,HCT,20.0,North Highline
-44.0,Uninc Urban King,2938.0,22.0,Renton PAA - East Renton,22.0,Renton PAA - East Renton,33.0,HCT,22.0,Renton PAA - East Renton
-44.0,Uninc Urban King,7565.0,23.0,Renton PAA - Fairwood,23.0,Renton PAA - Fairwood,33.0,HCT,23.0,Renton PAA - Fairwood
-44.0,Uninc Urban King,5100.0,24.0,Renton PAA - West Hill,24.0,Renton PAA - West Hill,33.0,HCT,24.0,Renton PAA - West Hill
-39.0,Shoreline,12283.0,25.0,Shoreline,25.0,Shoreline,33.0,HCT,25.0,Shoreline
-46.0,Woodinville,3725.0,26.0,Woodinville,26.0,Woodinville,33.0,HCT,26.0,Woodinville
-116.0,Algona,1220.0,27.0,Algona,27.0,Algona,33.0,CitiesTowns,27.0,Algona
-2.0,Beaux Arts,124.0,28.0,Beaux Arts,28.0,Beaux Arts,33.0,CitiesTowns,28.0,Beaux Arts
-5.0,Black Diamond,3298.0,29.0,Black Diamond,29.0,Black Diamond,33.0,CitiesTowns,29.0,Black Diamond
-9.0,Carnation,879.0,30.0,Carnation,30.0,Carnation,33.0,CitiesTowns,30.0,Carnation
-10.0,Clyde Hill,1123.0,31.0,Clyde Hill,31.0,Clyde Hill,33.0,CitiesTowns,31.0,Clyde Hill
-11.0,Covington,7329.0,32.0,Covington,32.0,Covington,33.0,CitiesTowns,32.0,Covington
-13.0,Duvall,3399.0,33.0,Duvall,33.0,Duvall,33.0,CitiesTowns,33.0,Duvall
-15.0,Enumclaw,4657.0,34.0,Enumclaw,34.0,Enumclaw,33.0,CitiesTowns,34.0,Enumclaw
-17.0,Hunts Point,202.0,35.0,Hunts Point,35.0,Hunts Point,33.0,CitiesTowns,35.0,Hunts Point
-25.0,Maple Valley,9748.0,36.0,Maple Valley,36.0,Maple Valley,33.0,CitiesTowns,36.0,Maple Valley
-26.0,Medina,1273.0,37.0,Medina,37.0,Medina,33.0,CitiesTowns,37.0,Medina
-28.0,Milton,454.0,38.0,Milton,38.0,Milton,33.0,CitiesTowns,38.0,Milton
-30.0,Normandy Park,2566.0,39.0,Normandy Park,39.0,Normandy Park,33.0,CitiesTowns,39.0,Normandy Park
-31.0,North Bend,2973.0,40.0,North Bend,40.0,North Bend,33.0,CitiesTowns,40.0,North Bend
-32.0,Pacific,2005.0,41.0,Pacific,41.0,Pacific,33.0,CitiesTowns,41.0,Pacific
-36.0,Sammamish,21608.0,42.0,Sammamish,42.0,Sammamish,33.0,CitiesTowns,42.0,Sammamish
-40.0,Skykomish,261.0,43.0,Skykomish,43.0,Skykomish,33.0,CitiesTowns,43.0,Skykomish
-42.0,Snoqualmie,4637.0,44.0,Snoqualmie,44.0,Snoqualmie,33.0,CitiesTowns,44.0,Snoqualmie
-47.0,Yarrow Point,451.0,45.0,Yarrow Point,45.0,Yarrow Point,33.0,CitiesTowns,45.0,Yarrow Point
-45.0,Uninc Urban King,81.0,46.0,Auburn PAA,46.0,Auburn PAA,33.0,UU,46.0,Auburn PAA
-45.0,Uninc Urban King,27.0,48.0,Bellevue PAA,48.0,Bellevue PAA,33.0,UU,48.0,Bellevue PAA
-45.0,Uninc Urban King,167.0,49.0,Black Diamond PAA,49.0,Black Diamond PAA,33.0,UU,49.0,Black Diamond PAA
-45.0,Uninc Urban King,107.0,51.0,Issaquah PAA,51.0,Issaquah PAA,33.0,UU,51.0,Issaquah PAA
-45.0,Uninc Urban King,246.0,52.0,Kent PAA,52.0,Kent PAA,33.0,UU,52.0,Kent PAA
-45.0,Uninc Urban King,707.0,53.0,King UGA,53.0,King UGA,33.0,UU,53.0,King UGA
-45.0,Uninc Urban King,3.0,57.0,Newcastle PAA,57.0,Newcastle PAA,33.0,UU,57.0,Newcastle PAA
-45.0,Uninc Urban King,551.0,58.0,Pacific PAA,58.0,Pacific PAA,33.0,UU,58.0,Pacific PAA
-45.0,Uninc Urban King,942.0,60.0,Redmond PAA,60.0,Redmond PAA,33.0,UU,60.0,Redmond PAA
-45.0,Uninc Urban King,374.0,61.0,Sammamish PAA,61.0,Sammamish PAA,33.0,UU,61.0,Sammamish PAA
-22.0,King Rural,56816.0,64.0,King Rural,64.0,King Rural,33.0,Rural,64.0,King Rural
-49.0,Bremerton,12511.0,65.0,Bremerton,65.0,Bremerton,35.0,Metro,65.0,Bremerton
-55.0,Uninc Urban Kitsap,4513.0,67.0,Bremerton UGA,67.0,Bremerton UGA,35.0,Metro,67.0,Bremerton UGA
-56.0,Uninc Urban Kitsap,6262.0,68.0,Silverdale,68.0,Silverdale,35.0,Core,68.0,Silverdale
-48.0,Bainbridge Island,10915.0,69.0,Bainbridge Island,69.0,Bainbridge Island,35.0,HCT,69.0,Bainbridge Island
-57.0,Uninc Urban Kitsap,788.0,70.0,Kingston UGA,70.0,Kingston UGA,35.0,HCT,70.0,Kingston UGA
-53.0,Port Orchard,6183.0,71.0,Port Orchard,71.0,Port Orchard,35.0,HCT,71.0,Port Orchard
-57.0,Uninc Urban Kitsap,4943.0,72.0,Port Orchard UGA,72.0,Port Orchard UGA,35.0,HCT,72.0,Port Orchard UGA
-54.0,Poulsbo,4650.0,73.0,Poulsbo,73.0,Poulsbo,35.0,HCT,73.0,Poulsbo
-57.0,Uninc Urban Kitsap,266.0,74.0,Poulsbo PUTA,74.0,Poulsbo PUTA,35.0,HCT,74.0,Poulsbo PUTA
-58.0,Uninc Urban Kitsap,8193.0,75.0,Central Kitsap UGA,75.0,Central Kitsap UGA,35.0,UU,75.0,Central Kitsap UGA
-51.0,Kitsap Rural,52702.0,76.0,Kitsap Rural,76.0,Kitsap Rural,35.0,Rural,76.0,Kitsap Rural
-82.0,Tacoma,57406.0,77.0,Tacoma,77.0,Tacoma,53.0,Metro,77.0,Tacoma
-59.0,Auburn,1757.0,78.0,Auburn,78.0,Auburn,53.0,Core,78.0,Auburn
-71.0,Lakewood,14735.0,79.0,Lakewood,79.0,Lakewood,53.0,Core,79.0,Lakewood
-76.0,Puyallup,11050.0,80.0,Puyallup,80.0,Puyallup,53.0,Core,80.0,Puyallup
-85.0,University Place,9100.0,81.0,University Place,81.0,University Place,53.0,Core,81.0,University Place
-64.0,DuPont,2686.0,82.0,DuPont,82.0,DuPont,53.0,HCT,82.0,DuPont
-68.0,Fife,2705.0,83.0,Fife,83.0,Fife,53.0,HCT,83.0,Fife
-69.0,Fircrest,1701.0,84.0,Fircrest,84.0,Fircrest,53.0,HCT,84.0,Fircrest
-83.0,Uninc Urban Pierce,47474.0,85.0,"Mid-County, Parkland-Spanaway-Midland, South Hill",85.0,"Mid-County, Parkland-Spanaway-Midland, South Hill",53.0,HCT,85.0,"Mid-County, Parkland-Spanaway-Midland, South Hill"
-81.0,Sumner,2725.0,86.0,Sumner,86.0,Sumner,53.0,HCT,86.0,Sumner
-61.0,Bonney Lake,7718.0,87.0,Bonney Lake,87.0,Bonney Lake,53.0,CitiesTowns,87.0,Bonney Lake
-62.0,Buckley,2307.0,88.0,Buckley,88.0,Buckley,53.0,CitiesTowns,88.0,Buckley
-63.0,Carbonado,326.0,89.0,Carbonado,89.0,Carbonado,53.0,CitiesTowns,89.0,Carbonado
-65.0,Eatonville,1290.0,90.0,Eatonville,90.0,Eatonville,53.0,CitiesTowns,90.0,Eatonville
-66.0,Edgewood,5001.0,91.0,Edgewood,91.0,Edgewood,53.0,CitiesTowns,91.0,Edgewood
-70.0,Gig Harbor,4623.0,92.0,Gig Harbor,92.0,Gig Harbor,53.0,CitiesTowns,92.0,Gig Harbor
-72.0,Milton,2034.0,93.0,Milton,93.0,Milton,53.0,CitiesTowns,93.0,Milton
-73.0,Orting,2953.0,94.0,Orting,94.0,Orting,53.0,CitiesTowns,94.0,Orting
-74.0,Pacific,165.0,95.0,Pacific,95.0,Pacific,53.0,CitiesTowns,95.0,Pacific
-77.0,Roy,350.0,96.0,Roy,96.0,Roy,53.0,CitiesTowns,96.0,Roy
-78.0,Ruston,480.0,97.0,Ruston,97.0,Ruston,53.0,CitiesTowns,97.0,Ruston
-79.0,South Prairie,228.0,98.0,South Prairie,98.0,South Prairie,53.0,CitiesTowns,98.0,South Prairie
-80.0,Steilacoom,2518.0,99.0,Steilacoom,99.0,Steilacoom,53.0,CitiesTowns,99.0,Steilacoom
-86.0,Wilkeson,296.0,100.0,Wilkeson,100.0,Wilkeson,53.0,CitiesTowns,100.0,Wilkeson
-84.0,Uninc Urban Pierce,27367.0,107.0,Pierce UGA,107.0,Pierce UGA,53.0,UU,107.0,Pierce UGA
-75.0,Pierce Rural,80929.0,124.0,Pierce Rural,124.0,Pierce Rural,53.0,Rural,124.0,Pierce Rural
-94.0,Everett,20708.0,125.0,Everett,125.0,Everett,61.0,Metro,125.0,Everett
-89.0,Bothell,5126.0,126.0,Bothell,126.0,Bothell,61.0,Core,126.0,Bothell
-99.0,Lynnwood,7668.0,127.0,Lynnwood,127.0,Lynnwood,61.0,Core,127.0,Lynnwood
-88.0,Arlington,6271.0,128.0,Arlington,128.0,Arlington,61.0,HCT,128.0,Arlington
-113.0,Uninc Urban Snohomish,10150.0,129.0,Bothell MUGA,129.0,Bothell MUGA,61.0,HCT,129.0,Bothell MUGA
-92.0,Edmonds,12556.0,130.0,Edmonds,130.0,Edmonds,61.0,HCT,130.0,Edmonds
-113.0,Uninc Urban Snohomish,1581.0,131.0,Edmonds MUGA,131.0,Edmonds MUGA,61.0,HCT,131.0,Edmonds MUGA
-113.0,Uninc Urban Snohomish,8738.0,132.0,Everett MUGA,132.0,Everett MUGA,61.0,HCT,132.0,Everett MUGA
-113.0,Uninc Urban Snohomish,1186.0,133.0,Larch Way Overlap,133.0,Larch Way Overlap,61.0,HCT,133.0,Larch Way Overlap
-113.0,Uninc Urban Snohomish,6465.0,135.0,Lynnwood MUGA,135.0,Lynnwood MUGA,61.0,HCT,135.0,Lynnwood MUGA
-101.0,Marysville,19847.0,136.0,Marysville,136.0,Marysville,61.0,HCT,136.0,Marysville
-102.0,Mill Creek,4248.0,138.0,Mill Creek,138.0,Mill Creek,61.0,HCT,138.0,Mill Creek
-113.0,Uninc Urban Snohomish,14161.0,139.0,Mill Creek MUGA,139.0,Mill Creek MUGA,61.0,HCT,139.0,Mill Creek MUGA
-105.0,Mountlake Terrace,4723.0,140.0,Mountlake Terrace,140.0,Mountlake Terrace,61.0,HCT,140.0,Mountlake Terrace
-106.0,Mukilteo,6020.0,141.0,Mukilteo,141.0,Mukilteo,61.0,HCT,141.0,Mukilteo
-113.0,Uninc Urban Snohomish,4211.0,142.0,Mukilteo MUGA,142.0,Mukilteo MUGA,61.0,HCT,142.0,Mukilteo MUGA
-90.0,Brier,2594.0,143.0,Brier,143.0,Brier,61.0,CitiesTowns,143.0,Brier
-91.0,Darrington,820.0,144.0,Darrington,144.0,Darrington,61.0,CitiesTowns,144.0,Darrington
-95.0,Gold Bar,896.0,145.0,Gold Bar,145.0,Gold Bar,61.0,CitiesTowns,145.0,Gold Bar
-96.0,Granite Falls,1864.0,146.0,Granite Falls,146.0,Granite Falls,61.0,CitiesTowns,146.0,Granite Falls
-97.0,Index,218.0,147.0,Index,147.0,Index,61.0,CitiesTowns,147.0,Index
-98.0,Lake Stevens,14054.0,148.0,Lake Stevens,148.0,Lake Stevens,61.0,CitiesTowns,148.0,Lake Stevens
-104.0,Monroe,6044.0,149.0,Monroe,149.0,Monroe,61.0,CitiesTowns,149.0,Monroe
-108.0,Snohomish,3649.0,150.0,Snohomish,150.0,Snohomish,61.0,CitiesTowns,150.0,Snohomish
-111.0,Stanwood,3017.0,151.0,Stanwood,151.0,Stanwood,61.0,CitiesTowns,151.0,Stanwood
-112.0,Sultan,2774.0,152.0,Sultan,152.0,Sultan,61.0,CitiesTowns,152.0,Sultan
-115.0,Woodway,590.0,153.0,Woodway,153.0,Woodway,61.0,CitiesTowns,153.0,Woodway
-114.0,Uninc Urban Snohomish,170.0,155.0,Arlington UGA,155.0,Arlington UGA,61.0,UU,155.0,Arlington UGA
-114.0,Uninc Urban Snohomish,736.0,156.0,Brier MUGA,156.0,Brier MUGA,61.0,UU,156.0,Brier MUGA
-114.0,Uninc Urban Snohomish,61.0,157.0,Darrington UGA,157.0,Darrington UGA,61.0,UU,157.0,Darrington UGA
-114.0,Uninc Urban Snohomish,399.0,158.0,Gold Bar UGA,158.0,Gold Bar UGA,61.0,UU,158.0,Gold Bar UGA
-114.0,Uninc Urban Snohomish,82.0,159.0,Granite Falls UGA,159.0,Granite Falls UGA,61.0,UU,159.0,Granite Falls UGA
-114.0,Uninc Urban Snohomish,691.0,161.0,Lake Stevens UGA,161.0,Lake Stevens UGA,61.0,UU,161.0,Lake Stevens UGA
-114.0,Uninc Urban Snohomish,3130.0,162.0,Lake Stickney Gap,162.0,Lake Stickney Gap,61.0,UU,162.0,Lake Stickney Gap
-114.0,Uninc Urban Snohomish,250.0,163.0,Maltby UGA,163.0,Maltby UGA,61.0,UU,163.0,Maltby UGA
-114.0,Uninc Urban Snohomish,77.0,164.0,Marysville UGA,164.0,Marysville UGA,61.0,UU,164.0,Marysville UGA
-114.0,Uninc Urban Snohomish,560.0,166.0,Monroe UGA,166.0,Monroe UGA,61.0,UU,166.0,Monroe UGA
-114.0,Uninc Urban Snohomish,10.0,167.0,Mountlake Terrace MUGA,167.0,Mountlake Terrace MUGA,61.0,UU,167.0,Mountlake Terrace MUGA
-114.0,Uninc Urban Snohomish,180.0,168.0,Paine Field Area,168.0,Paine Field Area,61.0,UU,168.0,Paine Field Area
-114.0,Uninc Urban Snohomish,5428.0,169.0,Silver Firs Gap,169.0,Silver Firs Gap,61.0,UU,169.0,Silver Firs Gap
-114.0,Uninc Urban Snohomish,567.0,170.0,Snohomish UGA,170.0,Snohomish UGA,61.0,UU,170.0,Snohomish UGA
-114.0,Uninc Urban Snohomish,90.0,172.0,Stanwood UGA,172.0,Stanwood UGA,61.0,UU,172.0,Stanwood UGA
-114.0,Uninc Urban Snohomish,33.0,174.0,Sultan UGA,174.0,Sultan UGA,61.0,UU,174.0,Sultan UGA
-109.0,Snohomish Rural,56249.0,176.0,Snohomish Rural,176.0,Snohomish Rural,61.0,Rural,176.0,Snohomish Rural
-45.0,Uninc Urban King,3661.0,201.0,King no growth UGA Bear Creek UPD,201.0,King no growth UGA Bear Creek UPD,33.0,UU,62.0,King no growth UGA
-45.0,Uninc Urban King,99.0,202.0,Carnation UGA,202.0,Carnation UGA,33.0,UU,30.0,Carnation
-45.0,Uninc Urban King,1.0,203.0,Covington PAA,203.0,Covington PAA,33.0,UU,32.0,Covington
-45.0,Uninc Urban King,79.0,204.0,Duvall UGA,204.0,Duvall UGA,33.0,UU,33.0,Duvall
-45.0,Uninc Urban King,314.0,205.0,Enumclaw UGA,205.0,Enumclaw UGA,33.0,UU,34.0,Enumclaw
-45.0,Uninc Urban King,348.0,206.0,King no growth UGA Milton PAA,206.0,King no growth UGA Milton PAA,33.0,UU,62.0,King no growth UGA
-45.0,Uninc Urban King,1115.0,207.0,North Bend UGA,207.0,North Bend UGA,33.0,UU,40.0,North Bend
-45.0,Uninc Urban King,354.0,208.0,Snoqualmie UGA,208.0,Snoqualmie UGA,33.0,UU,44.0,Snoqualmie
-45.0,Uninc Urban King,17.0,209.0,King no growth UGA Tukwila PAA,209.0,King no growth UGA Tukwila PAA,33.0,UU,62.0,King no growth UGA
-109.0,Snohomish Rural,4464.0,210.0,Tulalip Tribe,210.0,Tulalip Tribe,61.0,Rural,176.0,Snohomish Rural
-22.0,King Rural,9303.0,301.0,King Rural Ag & Resource,301.0,King Rural Ag & Resource,33.0,Rural,64.0,King Rural
-51.0,Kitsap Rural,221.0,302.0,Kitsap Rural Ag & Resource,302.0,Kitsap Rural Ag & Resource,35.0,Rural,76.0,Kitsap Rural
-75.0,Pierce Rural,2223.0,303.0,Pierce Rural Ag & Resource,303.0,Pierce Rural Ag & Resource,53.0,Rural,124.0,Pierce Rural
-109.0,Snohomish Rural,8752.0,304.0,Snohomish Rural Ag & Resource,304.0,Snohomish Rural Ag & Resource,61.0,Rural,176.0,Snohomish Rural
-49.0,Bremerton,15.0,401.0,NBK - Bremerton,401.0,NBK - Bremerton,35.0,Metro,65.0,Bremerton
-51.0,Kitsap Rural,20.0,402.0,NBK - Bangor,402.0,NBK - Bangor,35.0,Rural,76.0,Kitsap Rural
-75.0,Pierce Rural,15.0,403.0,JBLM - Rural,403.0,JBLM - Rural,53.0,Rural,124.0,Pierce Rural
-94.0,Everett,15.0,404.0,Naval Station Everett,404.0,Naval Station Everett,61.0,Metro,125.0,Everett
-84.0,Uninc Urban Pierce,12.0,405.0,JBLM - UGA,405.0,JBLM - UGA,53.0,UU,107.0,Pierce UGA
-3.0,Bellevue,5827.0,1001.0,Bellevue,1.0,Bellevue,33.0,Metro,1.0,Bellevue
-38.0,Seattle,79922.0,1002.0,Seattle,2.0,Seattle,33.0,Metro,2.0,Seattle
-1.0,Auburn,1636.0,1003.0,Auburn,3.0,Auburn,33.0,Core,3.0,Auburn
-6.0,Bothell,1041.0,1004.0,Bothell,4.0,Bothell,33.0,Core,4.0,Bothell
-7.0,Burien,2690.0,1005.0,Burien,5.0,Burien,33.0,Core,5.0,Burien
-16.0,Federal Way,1483.0,1006.0,Federal Way,6.0,Federal Way,33.0,Core,6.0,Federal Way
-18.0,Issaquah,503.0,1007.0,Issaquah,7.0,Issaquah,33.0,Core,7.0,Issaquah
-21.0,Kent,5302.0,1008.0,Kent,8.0,Kent,33.0,Core,8.0,Kent
-23.0,Kirkland,4173.0,1009.0,Kirkland,9.0,Kirkland,33.0,Core,9.0,Kirkland
-34.0,Redmond,893.0,1010.0,Redmond,10.0,Redmond,33.0,Core,10.0,Redmond
-35.0,Renton,3760.0,1011.0,Renton,11.0,Renton,33.0,Core,11.0,Renton
-37.0,SeaTac,1684.0,1012.0,SeaTac,12.0,SeaTac,33.0,Core,12.0,SeaTac
-43.0,Tukwila,2631.0,1013.0,Tukwila,13.0,Tukwila,33.0,Core,13.0,Tukwila
-12.0,Des Moines,1386.0,1014.0,Des Moines,14.0,Des Moines,33.0,HCT,14.0,Des Moines
-44.0,Uninc Urban King,196.0,1015.0,Federal Way PAA,15.0,Federal Way PAA,33.0,HCT,15.0,Federal Way PAA
-19.0,Kenmore,659.0,1016.0,Kenmore,16.0,Kenmore,33.0,HCT,16.0,Kenmore
-24.0,Lake Forest Park,929.0,1017.0,Lake Forest Park,17.0,Lake Forest Park,33.0,HCT,17.0,Lake Forest Park
-27.0,Mercer Island,647.0,1018.0,Mercer Island,18.0,Mercer Island,33.0,HCT,18.0,Mercer Island
-44.0,Uninc Urban King,1234.0,1020.0,North Highline,20.0,North Highline,33.0,HCT,20.0,North Highline
-39.0,Shoreline,5343.0,1025.0,Shoreline,25.0,Shoreline,33.0,HCT,25.0,Shoreline
-49.0,Bremerton,753.0,1065.0,Bremerton,65.0,Bremerton,35.0,Metro,65.0,Bremerton
-56.0,Uninc Urban Kitsap,525.0,1068.0,Silverdale,68.0,Silverdale,35.0,Core,68.0,Silverdale
-48.0,Bainbridge Island,456.0,1069.0,Bainbridge Island,69.0,Bainbridge Island,35.0,HCT,69.0,Bainbridge Island
-57.0,Uninc Urban Kitsap,343.0,1070.0,Kingston UGA,70.0,Kingston UGA,35.0,HCT,70.0,Kingston UGA
-53.0,Port Orchard,623.0,1071.0,Port Orchard,71.0,Port Orchard,35.0,HCT,71.0,Port Orchard
-57.0,Uninc Urban Kitsap,196.0,1072.0,Port Orchard UGA,72.0,Port Orchard UGA,35.0,HCT,72.0,Port Orchard UGA
-82.0,Tacoma,10986.0,1077.0,Tacoma,77.0,Tacoma,53.0,Metro,77.0,Tacoma
-71.0,Lakewood,1147.0,1079.0,Lakewood,79.0,Lakewood,53.0,Core,79.0,Lakewood
-76.0,Puyallup,1820.0,1080.0,Puyallup,80.0,Puyallup,53.0,Core,80.0,Puyallup
-85.0,University Place,604.0,1081.0,University Place,81.0,University Place,53.0,Core,81.0,University Place
-64.0,DuPont,147.0,1082.0,DuPont,82.0,DuPont,53.0,HCT,82.0,DuPont
-68.0,Fife,324.0,1083.0,Fife,83.0,Fife,53.0,HCT,83.0,Fife
-69.0,Fircrest,650.0,1084.0,Fircrest,84.0,Fircrest,53.0,HCT,84.0,Fircrest
-81.0,Sumner,1018.0,1086.0,Sumner,86.0,Sumner,53.0,HCT,86.0,Sumner
-94.0,Everett,6994.0,1125.0,Everett,125.0,Everett,61.0,Metro,125.0,Everett
-89.0,Bothell,979.0,1126.0,Bothell,126.0,Bothell,61.0,Core,126.0,Bothell
-99.0,Lynnwood,1587.0,1127.0,Lynnwood,127.0,Lynnwood,61.0,Core,127.0,Lynnwood
-88.0,Arlington,310.0,1128.0,Arlington,128.0,Arlington,61.0,HCT,128.0,Arlington
-113.0,Uninc Urban Snohomish,37.0,1129.0,Bothell MUGA,129.0,Bothell MUGA,61.0,HCT,129.0,Bothell MUGA
-92.0,Edmonds,1135.0,1130.0,Edmonds,130.0,Edmonds,61.0,HCT,130.0,Edmonds
-113.0,Uninc Urban Snohomish,5.0,1131.0,Edmonds MUGA,131.0,Edmonds MUGA,61.0,HCT,131.0,Edmonds MUGA
-113.0,Uninc Urban Snohomish,2366.0,1132.0,Everett MUGA,132.0,Everett MUGA,61.0,HCT,132.0,Everett MUGA
-113.0,Uninc Urban Snohomish,537.0,1133.0,Larch Way Overlap,133.0,Larch Way Overlap,61.0,HCT,133.0,Larch Way Overlap
-113.0,Uninc Urban Snohomish,1113.0,1135.0,Lynnwood MUGA,135.0,Lynnwood MUGA,61.0,HCT,135.0,Lynnwood MUGA
-101.0,Marysville,3274.0,1136.0,Marysville,136.0,Marysville,61.0,HCT,136.0,Marysville
-102.0,Mill Creek,1145.0,1138.0,Mill Creek,138.0,Mill Creek,61.0,HCT,138.0,Mill Creek
-113.0,Uninc Urban Snohomish,1373.0,1139.0,Mill Creek MUGA,139.0,Mill Creek MUGA,61.0,HCT,139.0,Mill Creek MUGA
-105.0,Mountlake Terrace,1235.0,1140.0,Mountlake Terrace,140.0,Mountlake Terrace,61.0,HCT,140.0,Mountlake Terrace
-106.0,Mukilteo,633.0,1141.0,Mukilteo,141.0,Mukilteo,61.0,HCT,141.0,Mukilteo
-113.0,Uninc Urban Snohomish,548.0,1142.0,Mukilteo MUGA,142.0,Mukilteo MUGA,61.0,HCT,142.0,Mukilteo MUGA
+city_id,city_name,cnt,control_hct_id,control_hct_name,control_id,control_name,county_id,target_id,target_name
+4,Bellevue,28832,1,Bellevue,1,Bellevue,33,1,Bellevue
+34,Seattle,106536,2,Seattle,2,Seattle,33,2,Seattle
+2,Auburn,16838,3,Auburn,3,Auburn,33,3,Auburn
+6,Bothell,6325,4,Bothell,4,Bothell,33,4,Bothell
+7,Burien,11978,5,Burien,5,Burien,33,5,Burien
+14,Federal Way,20651,6,Federal Way,6,Federal Way,33,6,Federal Way
+16,Issaquah,8464,7,Issaquah,7,Issaquah,33,7,Issaquah
+18,Kent,24089,8,Kent,8,Kent,33,8,Kent
+20,Kirkland,20942,9,Kirkland,9,Kirkland,33,9,Kirkland
+30,Redmond,13405,10,Redmond,10,Redmond,33,10,Redmond
+31,Renton,22824,11,Renton,11,Renton,33,11,Renton
+33,SeaTac,4941,12,SeaTac,12,SeaTac,33,12,SeaTac
+38,Tukwila,2687,13,Tukwila,13,Tukwila,33,13,Tukwila
+11,Des Moines,7530,14,Des Moines,14,Des Moines,33,14,Des Moines
+39,Uninc Urban King,8692,15,Federal Way PAA,15,Federal Way PAA,33,15,Federal Way PAA
+17,Kenmore,7065,16,Kenmore,16,Kenmore,33,16,Kenmore
+21,Lake Forest Park,4119,17,Lake Forest Park,17,Lake Forest Park,33,17,Lake Forest Park
+24,Mercer Island,7379,18,Mercer Island,18,Mercer Island,33,18,Mercer Island
+26,Newcastle,3925,19,Newcastle,19,Newcastle,33,19,Newcastle
+39,Uninc Urban King,4128,20,North Highline,20,North Highline,33,20,North Highline
+39,Uninc Urban King,2938,22,Renton PAA - East Renton,22,Renton PAA - East Renton,33,22,Renton PAA - East Renton
+39,Uninc Urban King,7565,23,Renton PAA - Fairwood,23,Renton PAA - Fairwood,33,23,Renton PAA - Fairwood
+39,Uninc Urban King,5100,24,Renton PAA - West Hill,24,Renton PAA - West Hill,33,24,Renton PAA - West Hill
+35,Shoreline,12283,25,Shoreline,25,Shoreline,33,25,Shoreline
+40,Woodinville,3725,26,Woodinville,26,Woodinville,33,26,Woodinville
+1,Algona,1220,27,Algona,27,Algona,33,27,Algona
+3,Beaux Arts,124,28,Beaux Arts,28,Beaux Arts,33,28,Beaux Arts
+5,Black Diamond,3299,29,Black Diamond,29,Black Diamond,33,29,Black Diamond
+8,Carnation,885,30,Carnation,30,Carnation,33,30,Carnation
+9,Clyde Hill,1123,31,Clyde Hill,31,Clyde Hill,33,31,Clyde Hill
+10,Covington,7329,32,Covington,32,Covington,33,32,Covington
+12,Duvall,3404,33,Duvall,33,Duvall,33,33,Duvall
+13,Enumclaw,4663,34,Enumclaw,34,Enumclaw,33,34,Enumclaw
+15,Hunts Point,202,35,Hunts Point,35,Hunts Point,33,35,Hunts Point
+22,Maple Valley,9748,36,Maple Valley,36,Maple Valley,33,36,Maple Valley
+23,Medina,1273,37,Medina,37,Medina,33,37,Medina
+25,Milton,454,38,Milton,38,Milton,33,38,Milton
+27,Normandy Park,2566,39,Normandy Park,39,Normandy Park,33,39,Normandy Park
+28,North Bend,2973,40,North Bend,40,North Bend,33,40,North Bend
+29,Pacific,2006,41,Pacific,41,Pacific,33,41,Pacific
+32,Sammamish,21608,42,Sammamish,42,Sammamish,33,42,Sammamish
+36,Skykomish,261,43,Skykomish,43,Skykomish,33,43,Skykomish
+37,Snoqualmie,4640,44,Snoqualmie,44,Snoqualmie,33,44,Snoqualmie
+41,Yarrow Point,451,45,Yarrow Point,45,Yarrow Point,33,45,Yarrow Point
+39,Uninc Urban King,81,46,Auburn PAA,46,Auburn PAA,33,46,Auburn PAA
+39,Uninc Urban King,27,48,Bellevue PAA,48,Bellevue PAA,33,48,Bellevue PAA
+39,Uninc Urban King,167,49,Black Diamond PAA,49,Black Diamond PAA,33,49,Black Diamond PAA
+39,Uninc Urban King,107,51,Issaquah PAA,51,Issaquah PAA,33,51,Issaquah PAA
+39,Uninc Urban King,246,52,Kent PAA,52,Kent PAA,33,52,Kent PAA
+39,Uninc Urban King,731,53,King UGA,53,King UGA,33,53,King UGA
+39,Uninc Urban King,3,57,Newcastle PAA,57,Newcastle PAA,33,57,Newcastle PAA
+39,Uninc Urban King,551,58,Pacific PAA,58,Pacific PAA,33,58,Pacific PAA
+39,Uninc Urban King,942,60,Redmond PAA,60,Redmond PAA,33,60,Redmond PAA
+39,Uninc Urban King,374,61,Sammamish PAA,61,Sammamish PAA,33,61,Sammamish PAA
+19,King Rural,56822,64,King Rural,64,King Rural,33,64,King Rural
+43,Bremerton,12511,65,Bremerton,65,Bremerton,35,65,Bremerton
+48,Uninc Urban Kitsap,4555,67,Bremerton UGA,67,Bremerton UGA,35,67,Bremerton UGA
+48,Uninc Urban Kitsap,6262,68,Silverdale,68,Silverdale,35,68,Silverdale
+42,Bainbridge Island,10915,69,Bainbridge Island,69,Bainbridge Island,35,69,Bainbridge Island
+48,Uninc Urban Kitsap,788,70,Kingston UGA,70,Kingston UGA,35,70,Kingston UGA
+46,Port Orchard,6184,71,Port Orchard,71,Port Orchard,35,71,Port Orchard
+48,Uninc Urban Kitsap,4943,72,Port Orchard UGA,72,Port Orchard UGA,35,72,Port Orchard UGA
+47,Poulsbo,4650,73,Poulsbo,73,Poulsbo,35,73,Poulsbo
+48,Uninc Urban Kitsap,266,74,Poulsbo PUTA,74,Poulsbo PUTA,35,74,Poulsbo PUTA
+48,Uninc Urban Kitsap,8193,75,Central Kitsap UGA,75,Central Kitsap UGA,35,75,Central Kitsap UGA
+45,Kitsap Rural,52703,76,Kitsap Rural,76,Kitsap Rural,35,76,Kitsap Rural
+71,Tacoma,57495,77,Tacoma,77,Tacoma,53,77,Tacoma
+49,Auburn,1757,78,Auburn,78,Auburn,53,78,Auburn
+60,Lakewood,14735,79,Lakewood,79,Lakewood,53,79,Lakewood
+65,Puyallup,11050,80,Puyallup,80,Puyallup,53,80,Puyallup
+73,University Place,9100,81,University Place,81,University Place,53,81,University Place
+53,DuPont,2686,82,DuPont,82,DuPont,53,82,DuPont
+57,Fife,2705,83,Fife,83,Fife,53,83,Fife
+58,Fircrest,1701,84,Fircrest,84,Fircrest,53,84,Fircrest
+72,Uninc Urban Pierce,47517,85,"Mid-County, Parkland-Spanaway-Midland, South Hill",85,"Mid-County, Parkland-Spanaway-Midland, South Hill",53,85,"Mid-County, Parkland-Spanaway-Midland, South Hill"
+70,Sumner,2725,86,Sumner,86,Sumner,53,86,Sumner
+50,Bonney Lake,7719,87,Bonney Lake,87,Bonney Lake,53,87,Bonney Lake
+51,Buckley,2310,88,Buckley,88,Buckley,53,88,Buckley
+52,Carbonado,326,89,Carbonado,89,Carbonado,53,89,Carbonado
+54,Eatonville,1290,90,Eatonville,90,Eatonville,53,90,Eatonville
+55,Edgewood,5001,91,Edgewood,91,Edgewood,53,91,Edgewood
+59,Gig Harbor,4623,92,Gig Harbor,92,Gig Harbor,53,92,Gig Harbor
+61,Milton,2037,93,Milton,93,Milton,53,93,Milton
+62,Orting,2953,94,Orting,94,Orting,53,94,Orting
+63,Pacific,165,95,Pacific,95,Pacific,53,95,Pacific
+66,Roy,350,96,Roy,96,Roy,53,96,Roy
+67,Ruston,480,97,Ruston,97,Ruston,53,97,Ruston
+68,South Prairie,228,98,South Prairie,98,South Prairie,53,98,South Prairie
+69,Steilacoom,2518,99,Steilacoom,99,Steilacoom,53,99,Steilacoom
+74,Wilkeson,296,100,Wilkeson,100,Wilkeson,53,100,Wilkeson
+72,Uninc Urban Pierce,27367,107,Pierce UGA,107,Pierce UGA,53,107,Pierce UGA
+64,Pierce Rural,80957,124,Pierce Rural,124,Pierce Rural,53,124,Pierce Rural
+80,Everett,20734,125,Everett,125,Everett,61,125,Everett
+76,Bothell,5126,126,Bothell,126,Bothell,61,126,Bothell
+85,Lynnwood,7669,127,Lynnwood,127,Lynnwood,61,127,Lynnwood
+75,Arlington,6273,128,Arlington,128,Arlington,61,128,Arlington
+95,Uninc Urban Snohomish,10150,129,Bothell MUGA,129,Bothell MUGA,61,129,Bothell MUGA
+79,Edmonds,12556,130,Edmonds,130,Edmonds,61,130,Edmonds
+95,Uninc Urban Snohomish,1581,131,Edmonds MUGA,131,Edmonds MUGA,61,131,Edmonds MUGA
+95,Uninc Urban Snohomish,8738,132,Everett MUGA,132,Everett MUGA,61,132,Everett MUGA
+95,Uninc Urban Snohomish,1186,133,Larch Way Overlap,133,Larch Way Overlap,61,133,Larch Way Overlap
+95,Uninc Urban Snohomish,6465,135,Lynnwood MUGA,135,Lynnwood MUGA,61,135,Lynnwood MUGA
+86,Marysville,19849,136,Marysville,136,Marysville,61,136,Marysville
+87,Mill Creek,4248,138,Mill Creek,138,Mill Creek,61,138,Mill Creek
+95,Uninc Urban Snohomish,14161,139,Mill Creek MUGA,139,Mill Creek MUGA,61,139,Mill Creek MUGA
+89,Mountlake Terrace,4723,140,Mountlake Terrace,140,Mountlake Terrace,61,140,Mountlake Terrace
+90,Mukilteo,6020,141,Mukilteo,141,Mukilteo,61,141,Mukilteo
+95,Uninc Urban Snohomish,4211,142,Mukilteo MUGA,142,Mukilteo MUGA,61,142,Mukilteo MUGA
+77,Brier,2594,143,Brier,143,Brier,61,143,Brier
+78,Darrington,820,144,Darrington,144,Darrington,61,144,Darrington
+81,Gold Bar,896,145,Gold Bar,145,Gold Bar,61,145,Gold Bar
+82,Granite Falls,1864,146,Granite Falls,146,Granite Falls,61,146,Granite Falls
+83,Index,218,147,Index,147,Index,61,147,Index
+84,Lake Stevens,14055,148,Lake Stevens,148,Lake Stevens,61,148,Lake Stevens
+88,Monroe,6046,149,Monroe,149,Monroe,61,149,Monroe
+91,Snohomish,3653,150,Snohomish,150,Snohomish,61,150,Snohomish
+93,Stanwood,3019,151,Stanwood,151,Stanwood,61,151,Stanwood
+94,Sultan,2774,152,Sultan,152,Sultan,61,152,Sultan
+96,Woodway,590,153,Woodway,153,Woodway,61,153,Woodway
+95,Uninc Urban Snohomish,170,155,Arlington UGA,155,Arlington UGA,61,155,Arlington UGA
+95,Uninc Urban Snohomish,736,156,Brier MUGA,156,Brier MUGA,61,156,Brier MUGA
+95,Uninc Urban Snohomish,61,157,Darrington UGA,157,Darrington UGA,61,157,Darrington UGA
+95,Uninc Urban Snohomish,399,158,Gold Bar UGA,158,Gold Bar UGA,61,158,Gold Bar UGA
+95,Uninc Urban Snohomish,82,159,Granite Falls UGA,159,Granite Falls UGA,61,159,Granite Falls UGA
+95,Uninc Urban Snohomish,691,161,Lake Stevens UGA,161,Lake Stevens UGA,61,161,Lake Stevens UGA
+95,Uninc Urban Snohomish,3130,162,Lake Stickney Gap,162,Lake Stickney Gap,61,162,Lake Stickney Gap
+95,Uninc Urban Snohomish,250,163,Maltby UGA,163,Maltby UGA,61,163,Maltby UGA
+95,Uninc Urban Snohomish,77,164,Marysville UGA,164,Marysville UGA,61,164,Marysville UGA
+95,Uninc Urban Snohomish,560,166,Monroe UGA,166,Monroe UGA,61,166,Monroe UGA
+95,Uninc Urban Snohomish,10,167,Mountlake Terrace MUGA,167,Mountlake Terrace MUGA,61,167,Mountlake Terrace MUGA
+95,Uninc Urban Snohomish,180,168,Paine Field Area,168,Paine Field Area,61,168,Paine Field Area
+95,Uninc Urban Snohomish,5428,169,Silver Firs Gap,169,Silver Firs Gap,61,169,Silver Firs Gap
+95,Uninc Urban Snohomish,567,170,Snohomish UGA,170,Snohomish UGA,61,170,Snohomish UGA
+95,Uninc Urban Snohomish,90,172,Stanwood UGA,172,Stanwood UGA,61,172,Stanwood UGA
+95,Uninc Urban Snohomish,33,174,Sultan UGA,174,Sultan UGA,61,174,Sultan UGA
+92,Snohomish Rural,56261,176,Snohomish Rural,176,Snohomish Rural,61,176,Snohomish Rural
+39,Uninc Urban King,3661,201,King no growth UGA Bear Creek UPD,201,King no growth UGA Bear Creek UPD,33,62,King no growth UGA
+39,Uninc Urban King,98,202,Carnation UGA,202,Carnation UGA,33,30,Carnation
+39,Uninc Urban King,1,203,Covington PAA,203,Covington PAA,33,32,Covington
+39,Uninc Urban King,74,204,Duvall UGA,204,Duvall UGA,33,33,Duvall
+39,Uninc Urban King,314,205,Enumclaw UGA,205,Enumclaw UGA,33,34,Enumclaw
+39,Uninc Urban King,348,206,King no growth UGA Milton PAA,206,King no growth UGA Milton PAA,33,62,King no growth UGA
+39,Uninc Urban King,1115,207,North Bend UGA,207,North Bend UGA,33,40,North Bend
+39,Uninc Urban King,354,208,Snoqualmie UGA,208,Snoqualmie UGA,33,44,Snoqualmie
+39,Uninc Urban King,17,209,King no growth UGA Tukwila PAA,209,King no growth UGA Tukwila PAA,33,62,King no growth UGA
+92,Snohomish Rural,4467,210,Tulalip Tribe,210,Tulalip Tribe,61,176,Snohomish Rural
+19,King Rural,9340,301,King Rural Ag & Resource,301,King Rural Ag & Resource,33,64,King Rural
+45,Kitsap Rural,278,302,Kitsap Rural Ag & Resource,302,Kitsap Rural Ag & Resource,35,76,Kitsap Rural
+64,Pierce Rural,2558,303,Pierce Rural Ag & Resource,303,Pierce Rural Ag & Resource,53,124,Pierce Rural
+92,Snohomish Rural,8767,304,Snohomish Rural Ag & Resource,304,Snohomish Rural Ag & Resource,61,176,Snohomish Rural
+43,Bremerton,16,401,NBK - Bremerton,401,NBK - Bremerton,35,65,Bremerton
+45,Kitsap Rural,20,402,NBK - Bangor,402,NBK - Bangor,35,76,Kitsap Rural
+64,Pierce Rural,44,403,JBLM - Rural,403,JBLM - Rural,53,124,Pierce Rural
+80,Everett,15,404,Naval Station Everett,404,Naval Station Everett,61,125,Everett
+72,Uninc Urban Pierce,12,405,JBLM - UGA,405,JBLM - UGA,53,107,Pierce UGA
+4,Bellevue,6136,1001,Bellevue,1,Bellevue,33,1,Bellevue
+34,Seattle,80988,1002,Seattle,2,Seattle,33,2,Seattle
+2,Auburn,1636,1003,Auburn,3,Auburn,33,3,Auburn
+6,Bothell,1041,1004,Bothell,4,Bothell,33,4,Bothell
+7,Burien,2690,1005,Burien,5,Burien,33,5,Burien
+14,Federal Way,1483,1006,Federal Way,6,Federal Way,33,6,Federal Way
+16,Issaquah,503,1007,Issaquah,7,Issaquah,33,7,Issaquah
+18,Kent,5302,1008,Kent,8,Kent,33,8,Kent
+20,Kirkland,4174,1009,Kirkland,9,Kirkland,33,9,Kirkland
+30,Redmond,893,1010,Redmond,10,Redmond,33,10,Redmond
+31,Renton,3760,1011,Renton,11,Renton,33,11,Renton
+33,SeaTac,1684,1012,SeaTac,12,SeaTac,33,12,SeaTac
+38,Tukwila,2631,1013,Tukwila,13,Tukwila,33,13,Tukwila
+11,Des Moines,1386,1014,Des Moines,14,Des Moines,33,14,Des Moines
+39,Uninc Urban King,196,1015,Federal Way PAA,15,Federal Way PAA,33,15,Federal Way PAA
+17,Kenmore,659,1016,Kenmore,16,Kenmore,33,16,Kenmore
+21,Lake Forest Park,929,1017,Lake Forest Park,17,Lake Forest Park,33,17,Lake Forest Park
+24,Mercer Island,647,1018,Mercer Island,18,Mercer Island,33,18,Mercer Island
+39,Uninc Urban King,1234,1020,North Highline,20,North Highline,33,20,North Highline
+35,Shoreline,5343,1025,Shoreline,25,Shoreline,33,25,Shoreline
+43,Bremerton,753,1065,Bremerton,65,Bremerton,35,65,Bremerton
+48,Uninc Urban Kitsap,525,1068,Silverdale,68,Silverdale,35,68,Silverdale
+42,Bainbridge Island,456,1069,Bainbridge Island,69,Bainbridge Island,35,69,Bainbridge Island
+48,Uninc Urban Kitsap,343,1070,Kingston UGA,70,Kingston UGA,35,70,Kingston UGA
+46,Port Orchard,628,1071,Port Orchard,71,Port Orchard,35,71,Port Orchard
+48,Uninc Urban Kitsap,196,1072,Port Orchard UGA,72,Port Orchard UGA,35,72,Port Orchard UGA
+71,Tacoma,10986,1077,Tacoma,77,Tacoma,53,77,Tacoma
+60,Lakewood,1147,1079,Lakewood,79,Lakewood,53,79,Lakewood
+65,Puyallup,1820,1080,Puyallup,80,Puyallup,53,80,Puyallup
+73,University Place,604,1081,University Place,81,University Place,53,81,University Place
+53,DuPont,147,1082,DuPont,82,DuPont,53,82,DuPont
+57,Fife,324,1083,Fife,83,Fife,53,83,Fife
+58,Fircrest,650,1084,Fircrest,84,Fircrest,53,84,Fircrest
+70,Sumner,1018,1086,Sumner,86,Sumner,53,86,Sumner
+80,Everett,6994,1125,Everett,125,Everett,61,125,Everett
+76,Bothell,979,1126,Bothell,126,Bothell,61,126,Bothell
+85,Lynnwood,1587,1127,Lynnwood,127,Lynnwood,61,127,Lynnwood
+75,Arlington,310,1128,Arlington,128,Arlington,61,128,Arlington
+95,Uninc Urban Snohomish,37,1129,Bothell MUGA,129,Bothell MUGA,61,129,Bothell MUGA
+79,Edmonds,1135,1130,Edmonds,130,Edmonds,61,130,Edmonds
+95,Uninc Urban Snohomish,5,1131,Edmonds MUGA,131,Edmonds MUGA,61,131,Edmonds MUGA
+95,Uninc Urban Snohomish,2366,1132,Everett MUGA,132,Everett MUGA,61,132,Everett MUGA
+95,Uninc Urban Snohomish,537,1133,Larch Way Overlap,133,Larch Way Overlap,61,133,Larch Way Overlap
+95,Uninc Urban Snohomish,1113,1135,Lynnwood MUGA,135,Lynnwood MUGA,61,135,Lynnwood MUGA
+86,Marysville,3274,1136,Marysville,136,Marysville,61,136,Marysville
+87,Mill Creek,1145,1138,Mill Creek,138,Mill Creek,61,138,Mill Creek
+95,Uninc Urban Snohomish,1373,1139,Mill Creek MUGA,139,Mill Creek MUGA,61,139,Mill Creek MUGA
+89,Mountlake Terrace,1235,1140,Mountlake Terrace,140,Mountlake Terrace,61,140,Mountlake Terrace
+90,Mukilteo,633,1141,Mukilteo,141,Mukilteo,61,141,Mukilteo
+95,Uninc Urban Snohomish,548,1142,Mukilteo MUGA,142,Mukilteo MUGA,61,142,Mukilteo MUGA
